@@ -1,16 +1,94 @@
-## Hi there 👋
+<div align="center" width="50">
 
-<!--
-**Mazen-Mansour10/Mazen-Mansour10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1>Hi 👋, I'm Mazen Mansour</h1>
+<h3>💻 Programmer | Computer Science</h3>
 
-Here are some ideas to get you started:
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<details>
+<p><strong><summary>Busy Coding & Vibing To:</summary></strong></p>
+
+</details>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Mazen-Mansour10&style=flat&color=orange&label=PROFILE+VIEWS)
+[![GitHub](https://img.shields.io/badge/Mazen--Mansour10-GitHub-black?style=flat&logo=github)](https://github.com/Mazen-Mansour10)
+
+</div>
+
+<hr>
+
+![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
+![semicolon](https://img.shields.io/badge/-%3A-orange)
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![Html](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![Css](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Vscode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
+
+```cpp
+// tools_I_use organized
+
+class About {
+public:
+    string name = "Mazen Mansour";
+    string role = "Programmer";
+    string field = "Computer Science";
+
+    vector<string> ProgrammingLanguages = {
+        "C",
+        "C++",
+        "Java",
+        "HTML",
+        "CSS"
+    };
+
+    vector<string> Editors = {
+        "Visual Studio Code"
+    };
+
+    vector<string> OtherTools = {
+        "Git",
+        "Markdown"
+    };
+};
+```
+
+- <img alt="GIF" src="https://github.com/SP-XD/SP-XD/blob/main/images/Developer.gif" width="25"/> &nbsp; I'm currently improving my **Programming Skills**.
+- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hyperkitty.gif?raw=true" width="20"/> &nbsp; I enjoy exploring **Computer Science & Technology**. <br>
+- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="25"/> &nbsp; Ask me about **C, C++, Java, HTML & CSS**. <br>
+- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/letterbox.gif?raw=true" width="25"/> &nbsp; Find me on GitHub: **[Mazen Mansour](https://github.com/Mazen-Mansour10)**<br>
+- &nbsp;&nbsp;<img src="https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true" width="12"/> &nbsp; Fun fact: Every expert was once a beginner.<br>
+
+<div align="center">
+
+<a href="https://github.com/Mazen-Mansour10">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mazen-Mansour10&theme=nord_dark" width="32.5%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mazen-Mansour10&theme=nord_dark" width="32.5%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mazen-Mansour10&theme=nord_dark" width="32.5%">
+
+</a>
+
+<details>
+  <summary>More stats</summary>
+
+<img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mazen-Mansour10&theme=nord_dark">
+
+</details>
+
+<hr>
+
+**Code Cycle**<br>
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Broken system!"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="It's working!"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="It's working but you don't know how!"/><br>
+
+</div>
