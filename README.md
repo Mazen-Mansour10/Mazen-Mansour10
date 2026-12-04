@@ -3,9 +3,6 @@
 <h1>Hi 👋, I'm Mazen Mansour</h1>
 <h3>💻 Programmer | Computer Science</h3>
 
-<p align="center">
-  <img src="images/mazen-banner.jpg" alt="Mazen Mansour Banner" width="60%"/>
-</p>
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
 <div align="center">
