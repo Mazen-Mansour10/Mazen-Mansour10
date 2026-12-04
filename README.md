@@ -8,6 +8,25 @@
 </p>
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
+<div align="center">
+
+## 🌐 Connect With Me
+
+<a href="https://www.facebook.com/share/1QLoUjpXGZ/">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/mazen_mansour10">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://x.com/MazenMansor10">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/mazen-mansor-512858426">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
 <details>
 <p><strong><summary>Busy Coding & Vibing To:</summary></strong></p>
 
